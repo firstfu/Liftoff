@@ -146,9 +146,11 @@ private struct GeneralSettings: View {
                     Spacer()
                     Button("檢查更新…", action: context.checkForUpdates)
                 }
-                Toggle("每週自動檢查更新", isOn: $settings.autoChecksForUpdates)
-                Toggle("自動下載並安裝更新", isOn: $settings.autoInstallsUpdates)
-                    .disabled(!settings.autoChecksForUpdates)
+                Picker("自動更新", selection: $settings.updateMode) {
+                    Text("下載並安裝").tag(AppSettings.UpdateMode.install)
+                    Text("只通知我").tag(AppSettings.UpdateMode.notify)
+                    Text("關閉").tag(AppSettings.UpdateMode.off)
+                }
                 Text("只會向 GitHub 查詢最新版本並下載更新，不送出任何資料；關閉後除非你按「檢查更新」，Liftoff 不會連網。")
                     .font(.footnote).foregroundStyle(.secondary)
                 if settings.autoChecksForUpdates && settings.autoInstallsUpdates {

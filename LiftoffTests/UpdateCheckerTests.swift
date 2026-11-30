@@ -43,4 +43,26 @@ struct UpdateCheckerTests {
         settings.autoChecksForUpdates = false
         #expect(AppSettings(defaults: defaults).autoChecksForUpdates == false)
     }
+
+    /// 設定頁的三選一要正確對應兩個布林值；既有使用者存的組合要對到正確選項，關閉再打開要回到原本的模式。
+    @Test func updateModeMapsToBothFlags() throws {
+        let suite = "UpdateCheckerTests-\(UUID().uuidString)"
+        let defaults = try #require(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let settings = AppSettings(defaults: defaults)
+        #expect(settings.updateMode == .install)
+
+        settings.updateMode = .notify
+        #expect(settings.autoChecksForUpdates && !settings.autoInstallsUpdates)
+        settings.updateMode = .off
+        #expect(!settings.autoChecksForUpdates)
+        settings.updateMode = .notify
+        #expect(settings.updateMode == .notify)
+        settings.updateMode = .install
+        #expect(settings.autoChecksForUpdates && settings.autoInstallsUpdates)
+
+        // 舊版存下的組合（自動檢查關、自動安裝開）在新選單顯示為「關閉」
+        settings.autoChecksForUpdates = false
+        #expect(AppSettings(defaults: defaults).updateMode == .off)
+    }
 }

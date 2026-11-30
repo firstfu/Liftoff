@@ -163,6 +163,21 @@ final class AppSettings {
     /// 自動下載更新並在閒置時重新啟動安裝（預設開啟；需搭配 `autoChecksForUpdates`）
     var autoInstallsUpdates: Bool { didSet { save(autoInstallsUpdates, forKey: Key.autoInstallsUpdates) } }
 
+    enum UpdateMode: Hashable { case install, notify, off }
+
+    /// 設定頁「自動更新」三選一，對應上面兩個值（issue #6：兩個連動開關使用者看不懂差別）。
+    /// 選「關閉」時保留 `autoInstallsUpdates` 原值，再打開會回到原本的「安裝／只通知」。
+    var updateMode: UpdateMode {
+        get {
+            guard autoChecksForUpdates else { return .off }
+            return autoInstallsUpdates ? .install : .notify
+        }
+        set {
+            autoChecksForUpdates = newValue != .off
+            if newValue != .off { autoInstallsUpdates = newValue == .install }
+        }
+    }
+
     /// 開機自動啟動（直接讀寫 SMAppService，不另存）
     var launchAtLogin: Bool {
         get {

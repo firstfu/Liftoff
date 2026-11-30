@@ -926,6 +926,89 @@
         }
       }
     },
+    "下載並安裝": {
+      "comment": "出現在 SettingsView.swift（英文：Download and install）",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laden und installieren"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download and install"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargar e instalar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Télécharger et installer"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scarica e installa"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ダウンロードしてインストール"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다운로드 및 설치"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloaden en installeren"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baixar e instalar"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Загружать и устанавливать"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İndir ve yükle"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下载并安装"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下載並安裝"
+          }
+        }
+      }
+    },
     "不授權也能當啟動台使用，只是少了視窗預覽與切換。": {
       "comment": "出現在 SettingsView.swift（英文：Liftoff still works as a launcher without these permissions; you only lose window previews and window switching.）",
       "localizations": {
@@ -2914,6 +2997,89 @@
           "stringUnit": {
             "state": "translated",
             "value": "只會向 GitHub 查詢最新版本並下載更新，不送出任何資料；關閉後除非你按「檢查更新」，Liftoff 不會連網。"
+          }
+        }
+      }
+    },
+    "只通知我": {
+      "comment": "出現在 SettingsView.swift（英文：Notify me only）",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nur benachrichtigen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notify me only"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo notificarme"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Me notifier uniquement"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo notifica"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通知のみ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "알림만"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alleen melden"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apenas notificar"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Только уведомлять"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yalnızca bildir"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅通知我"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只通知我"
           }
         }
       }
@@ -9226,89 +9392,6 @@
         }
       }
     },
-    "每週自動檢查更新": {
-      "comment": "出現在 SettingsView.swift（英文：Check for updates weekly）",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wöchentlich nach Updates suchen"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Check for updates weekly"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Buscar actualizaciones cada semana"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rechercher les mises à jour chaque semaine"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verifica aggiornamenti ogni settimana"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "毎週アップデートを自動確認"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "매주 자동으로 업데이트 확인"
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wekelijks op updates controleren"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verificar atualizações toda semana"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Проверять обновления раз в неделю"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Güncellemeleri haftalık denetle"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "每周自动检查更新"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "每週自動檢查更新"
-          }
-        }
-      }
-    },
     "每頁列數：%lld": {
       "comment": "出現在 SettingsView.swift（英文：Rows per Page: %lld）",
       "localizations": {
@@ -13127,85 +13210,85 @@
         }
       }
     },
-    "自動下載並安裝更新": {
-      "comment": "出現在 SettingsView.swift（英文：Automatically download and install updates）",
+    "自動更新": {
+      "comment": "出現在 SettingsView.swift（英文：Automatic updates）",
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updates automatisch laden und installieren"
+            "value": "Automatische Updates"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatically download and install updates"
+            "value": "Automatic updates"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descargar e instalar actualizaciones automáticamente"
+            "value": "Actualizaciones automáticas"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Télécharger et installer automatiquement les mises à jour"
+            "value": "Mises à jour automatiques"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scarica e installa automaticamente gli aggiornamenti"
+            "value": "Aggiornamenti automatici"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "アップデートを自動的にダウンロードしてインストール"
+            "value": "自動アップデート"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "업데이트 자동으로 다운로드 및 설치"
+            "value": "자동 업데이트"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download en installeer updates automatisch"
+            "value": "Automatische updates"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baixar e instalar atualizações automaticamente"
+            "value": "Atualizações Automáticas"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Автоматически загружать и устанавливать обновления"
+            "value": "Автообновление"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Güncellemeleri otomatik olarak indir ve yükle"
+            "value": "Otomatik Güncellemeler"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "自动下载并安装更新"
+            "value": "自动更新"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "自動下載並安裝更新"
+            "value": "自動更新"
           }
         }
       }

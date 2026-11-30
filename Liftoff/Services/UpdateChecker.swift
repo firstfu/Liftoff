@@ -91,15 +91,24 @@ final class UpdateChecker: NSObject {
         idleTimer?.invalidate()
         idleTimer = nil
         self.installNow = nil
+        CustomIconKeeper.save("閒置安裝前")
         installNow()
     }
 }
 
 extension UpdateChecker: SPUUpdaterDelegate {
+    /// 即將替換 App：先存一份自訂圖示，新版啟動後由 `CustomIconKeeper` 貼回（啟動後才換的圖示也不會漏）。
+    /// 只有手動「安裝並重新啟動」會走這裡；背景下載後「結束時安裝」不會呼叫（實測），那條路在下方的
+    /// `willInstallUpdateOnQuit` 與 `installIfIdle` 存。
+    func updater(_ updater: SPUUpdater, willInstallUpdate item: SUAppcastItem) {
+        CustomIconKeeper.save("即將安裝")
+    }
+
     /// 更新已在背景下載好、預定在結束時安裝。Liftoff 常駐、幾乎不會結束，所以改成閒置時主動安裝。
     /// - Returns: true 表示由我們決定何時安裝（仍保留結束時安裝）
     func updater(_ updater: SPUUpdater, willInstallUpdateOnQuit item: SUAppcastItem, immediateInstallationBlock: @escaping () -> Void) -> Bool {
         Log.app.notice("背景更新：\(item.displayVersionString, privacy: .public) 已下載，等閒置時安裝")
+        CustomIconKeeper.save("更新已下載")
         scheduleQuietInstall(immediateInstallationBlock)
         return true
     }

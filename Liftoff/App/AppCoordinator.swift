@@ -82,6 +82,8 @@ final class AppCoordinator {
         updates.canRestartQuietly = { [weak self] in self?.controller.isVisible == false }
         settings.availableUpdateVersion = nil
         updates.start()
+        // 不在啟動關鍵路徑上：讀寫圖示要幾十毫秒，晚幾秒做即可
+        DispatchQueue.main.asyncAfter(deadline: .now() + 3) { CustomIconKeeper.run() }
         applyActivationPolicy()
         phase("settings")
 

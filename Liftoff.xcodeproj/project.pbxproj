@@ -23,6 +23,7 @@
 		2818B77870C69DA99B30EAFE /* LabelStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CE5B45B2370CF04FDAFED69 /* LabelStore.swift */; };
 		28BD6129D814F640A954123E /* GridLayers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53A8C75E5B11FEBFF144DAC7 /* GridLayers.swift */; };
 		2B8DA14F682B2B93A7DD8404 /* SelfTest+Demo.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA81520E776A01D94ED9B9B3 /* SelfTest+Demo.swift */; };
+		2CEBB57F883910B43BEDE876 /* CustomIconKeeper.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6CD11D811C319EAF9EC0EAB /* CustomIconKeeper.swift */; };
 		2F90542619EA107CF1BC828A /* WallpaperPresets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FC1D4C11A9692CB3D6BE25A /* WallpaperPresets.swift */; };
 		343A006FB3924496FE20AFB6 /* Uninstaller.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF77B24B8606185953AA5FD6 /* Uninstaller.swift */; };
 		37DA33B692EBE1397D635757 /* HotKeyService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 878DC2F83884EB8189CFA663 /* HotKeyService.swift */; };
@@ -60,6 +61,7 @@
 		979F5BA8F73041A0C3EBA9FD /* WindowSearchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAE9CF46797CED7C69C04A20 /* WindowSearchTests.swift */; };
 		981E5930550298F967C3F98F /* SelfTest+Preview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0016CC1E27FFCA3B6207BB31 /* SelfTest+Preview.swift */; };
 		9AC04757250DDA907F8D4D95 /* SettingsIPC.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC9F1FEEF2D36F53C77FABA7 /* SettingsIPC.swift */; };
+		A077759B1D8FBC897FD883BE /* CustomIconKeeperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02F88C26C8A2DB7206FB4D90 /* CustomIconKeeperTests.swift */; };
 		A231CAE89918D75EFAB655B2 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D149C029BAB8771AD6E381C1 /* AppCoordinator.swift */; };
 		A72D05B061F90A7E98942BE2 /* UpdateCheckerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5EACF8CA9D58F7085C7B18 /* UpdateCheckerTests.swift */; };
 		AB8F99024D2CAA0C4559CDF3 /* AXExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 409477CA01B0448AEB4DE07B /* AXExtensions.swift */; };
@@ -103,6 +105,7 @@
 /* Begin PBXFileReference section */
 		0016CC1E27FFCA3B6207BB31 /* SelfTest+Preview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SelfTest+Preview.swift"; sourceTree = "<group>"; };
 		02E077D59A2F669D59094A02 /* GridRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridRenderer.swift; sourceTree = "<group>"; };
+		02F88C26C8A2DB7206FB4D90 /* CustomIconKeeperTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomIconKeeperTests.swift; sourceTree = "<group>"; };
 		05ADDCD75D91D4D0B1326EEE /* PinchIntentTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinchIntentTests.swift; sourceTree = "<group>"; };
 		06DFC4640E9EF1276C6B2832 /* MultitouchDeviceWatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultitouchDeviceWatcher.swift; sourceTree = "<group>"; };
 		09C01447C02A7FDF764F2F84 /* BackgroundRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundRenderer.swift; sourceTree = "<group>"; };
@@ -165,6 +168,7 @@
 		D216181C82306FC7EAF1877C /* MenuBarIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarIcon.swift; sourceTree = "<group>"; };
 		D24830FBD3733C269825C976 /* AppClassifierTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppClassifierTests.swift; sourceTree = "<group>"; };
 		D3266004A58BC73F1EBEB60A /* DockZoneTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockZoneTests.swift; sourceTree = "<group>"; };
+		D6CD11D811C319EAF9EC0EAB /* CustomIconKeeper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomIconKeeper.swift; sourceTree = "<group>"; };
 		D94CFF12926C8BDC952DBBFE /* GridMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridMetrics.swift; sourceTree = "<group>"; };
 		DA27FF1E1AE978D97A5CA784 /* WindowSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowSnapshot.swift; sourceTree = "<group>"; };
 		DC9F1FEEF2D36F53C77FABA7 /* SettingsIPC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsIPC.swift; sourceTree = "<group>"; };
@@ -268,6 +272,7 @@
 				A86E205A8525D72DFA65876C /* AppCatalog.swift */,
 				7C5A02512C1D12EA10EA793A /* AppInfo.swift */,
 				09C01447C02A7FDF764F2F84 /* BackgroundRenderer.swift */,
+				D6CD11D811C319EAF9EC0EAB /* CustomIconKeeper.swift */,
 				E32E4804C6D12E8A2A0450A6 /* DockSwipeBlocker.swift */,
 				FE3749034448766A416452E0 /* HotCornerService.swift */,
 				878DC2F83884EB8189CFA663 /* HotKeyService.swift */,
@@ -310,6 +315,7 @@
 				D24830FBD3733C269825C976 /* AppClassifierTests.swift */,
 				8278001278164CA9471A71B0 /* AppSettingsSyncTests.swift */,
 				9683709034D8C85CCF265165 /* BackgroundRendererTests.swift */,
+				02F88C26C8A2DB7206FB4D90 /* CustomIconKeeperTests.swift */,
 				D3266004A58BC73F1EBEB60A /* DockZoneTests.swift */,
 				B3CA71999D416D97CAA8EF5D /* GridMetricsTests.swift */,
 				41D74CA77F980139C456C1C8 /* LaunchpadImporterTests.swift */,
@@ -511,6 +517,7 @@
 				5014578F9C50A7E18083FC34 /* AppClassifierTests.swift in Sources */,
 				7314B691E5FAB883644A0E90 /* AppSettingsSyncTests.swift in Sources */,
 				01E5A1C61F94950651FC30AF /* BackgroundRendererTests.swift in Sources */,
+				A077759B1D8FBC897FD883BE /* CustomIconKeeperTests.swift in Sources */,
 				6D3BCDE063BB33B737CFD2B1 /* DockZoneTests.swift in Sources */,
 				BB44AE1C19CE094818B23300 /* GridMetricsTests.swift in Sources */,
 				DE42BDC9A8D5E30303852158 /* LaunchpadImporterTests.swift in Sources */,
@@ -540,6 +547,7 @@
 				CB7A5B6140AF2101ACA78FC6 /* AppInfo.swift in Sources */,
 				038AE01DAA2C38143AE272E1 /* AppSettings.swift in Sources */,
 				6EAFEF67D02F7ED7FABE2BD5 /* BackgroundRenderer.swift in Sources */,
+				2CEBB57F883910B43BEDE876 /* CustomIconKeeper.swift in Sources */,
 				43DC4C6C9205E5A6BED5C50D /* DockHandoff.swift in Sources */,
 				73A259C626AEAACD92B6BB50 /* DockSwipeBlocker.swift in Sources */,
 				662600198B27F1F94E4DD495 /* FolderPanelView.swift in Sources */,

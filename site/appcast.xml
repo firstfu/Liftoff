@@ -4,6 +4,15 @@
     <title>Liftoff</title>
     <!-- 由 scripts/appcast.sh 產生，新版本加在最上面 -->
     <item>
+      <title>1.5.3</title>
+      <pubDate>Mon, 30 Nov 2026 20:49:19 +0000</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>1.5.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/firstfu/Liftoff/releases/tag/v1.5.3</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/firstfu/Liftoff/releases/download/v1.5.3/Liftoff.zip" type="application/octet-stream" sparkle:edSignature="Uoa/S/9568TO4sk8Rs3zok3VH/yMln4Zb2mv1nSmDYuV0H7FLnECF93riAfJ0N33OSzsqFl4zlqBU2PadFR/BQ==" length="4394689" />
+    </item>
+    <item>
       <title>1.5.2</title>
       <pubDate>Sat, 28 Nov 2026 04:25:08 +0000</pubDate>
       <sparkle:version>20</sparkle:version>

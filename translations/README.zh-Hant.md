@@ -84,7 +84,7 @@ macOS 26 把經典的啟動台格線換成了「App」清單。如果你和我�
 ## 隱私
 
 Liftoff 不會蒐集或送出任何關於你的資料。視窗縮圖只在你的 Mac 上擷取與顯示，不會離開你的電腦。
-它唯一的連線是為了更新：每週讀取一次 GitHub Pages 上的更新清單，有新版本時再從 GitHub Releases 下載。在設定中關閉 **每週自動檢查更新** 後，除非你按下 **檢查更新…**，Liftoff 不會連網。
+它唯一的連線是為了更新：每週讀取一次 GitHub Pages 上的更新清單，有新版本時再從 GitHub Releases 下載。在設定中把 **自動更新** 設為 **關閉** 後，除非你按下 **檢查更新…**，Liftoff 不會連網。
 
 不必只聽我說：用到各項權限的程式碼都在這裡，[`Liftoff/Preview`](../Liftoff/Preview)（螢幕與系統錄音：縮圖；輔助使用：列出與切換視窗）和 [`Liftoff/Services`](../Liftoff/Services)（快速鍵、熱點、觸控式軌跡板手勢、擋下四指滑動，以及 `UpdateChecker.swift` 裡的檢查更新）。用 Little Snitch 或 LuLu 也能確認。
 

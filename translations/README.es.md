@@ -84,7 +84,7 @@ Medido por la propia app en un Mac real (`scripts/selftest.sh` reproduce las cif
 ## Privacidad
 
 Liftoff no recopila ni envía ningún dato sobre ti. Las miniaturas de ventanas se capturan y muestran localmente y nunca salen de tu Mac.
-Su única conexión de red es para las actualizaciones: una vez por semana lee la lista de actualizaciones en GitHub Pages y, si hay una versión nueva, la descarga de GitHub Releases. Desactiva **Buscar actualizaciones cada semana** en los ajustes y Liftoff no se conectará a menos que hagas clic en **Buscar actualizaciones…**.
+Su única conexión de red es para las actualizaciones: una vez por semana lee la lista de actualizaciones en GitHub Pages y, si hay una versión nueva, la descarga de GitHub Releases. Pon **Actualizaciones automáticas** en **No** en los ajustes y Liftoff no se conectará a menos que hagas clic en **Buscar actualizaciones…**.
 
 No hace falta que me creas: el código que usa cada permiso está en [`Liftoff/Preview`](../Liftoff/Preview) (Grabación de pantalla: miniaturas; Accesibilidad: listar y cambiar de ventana) y en [`Liftoff/Services`](../Liftoff/Services) (atajo de teclado, esquina activa, gesto del trackpad, bloqueo del deslizamiento con cuatro dedos y la búsqueda de actualizaciones en `UpdateChecker.swift`). Little Snitch o LuLu también te lo confirmarán.
 

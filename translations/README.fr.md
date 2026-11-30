@@ -84,7 +84,7 @@ Mesuré sur un vrai Mac par l’app elle-même (`scripts/selftest.sh` reproduit 
 ## Confidentialité
 
 Liftoff ne collecte ni n’envoie aucune donnée vous concernant. Les vignettes de fenêtres sont capturées et affichées localement et ne quittent jamais votre Mac.
-Sa seule connexion réseau sert aux mises à jour : une fois par semaine, il lit la liste des mises à jour sur GitHub Pages et, si une nouvelle version existe, la télécharge depuis GitHub Releases. Désactivez **Rechercher les mises à jour chaque semaine** dans les réglages et Liftoff ne se connectera plus, sauf si vous cliquez sur **Rechercher les mises à jour…**.
+Sa seule connexion réseau sert aux mises à jour : une fois par semaine, il lit la liste des mises à jour sur GitHub Pages et, si une nouvelle version existe, la télécharge depuis GitHub Releases. Réglez **Mises à jour automatiques** sur **Désactivé** dans les réglages et Liftoff ne se connectera plus, sauf si vous cliquez sur **Rechercher les mises à jour…**.
 
 Ne me croyez pas sur parole : le code qui utilise chaque autorisation se trouve dans [`Liftoff/Preview`](../Liftoff/Preview) (Enregistrement de l’écran : miniatures ; Accessibilité : liste des fenêtres et changement de fenêtre) et [`Liftoff/Services`](../Liftoff/Services) (raccourci clavier, coin actif, geste au trackpad, blocage du balayage à quatre doigts, et la recherche de mises à jour dans `UpdateChecker.swift`). Little Snitch ou LuLu le confirmeront aussi.
 

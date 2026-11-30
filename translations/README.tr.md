@@ -86,7 +86,7 @@ Uygulamanın kendisi tarafından gerçek bir Mac'te ölçüldü (`scripts/selfte
 ## Gizlilik
 
 Liftoff sizinle ilgili hiçbir veri toplamaz veya göndermez. Pencere küçük resimleri yalnızca Mac’inizde yakalanır ve gösterilir, asla dışarı çıkmaz.
-Yaptığı tek ağ bağlantısı güncellemeler içindir: haftada bir GitHub Pages’teki güncelleme listesini okur ve yeni bir sürüm varsa GitHub Releases’ten indirir. Ayarlar’da **Güncellemeleri haftalık denetle** seçeneğini kapatırsanız, **Güncellemeleri Denetle…** düğmesini tıklamadığınız sürece Liftoff internete bağlanmaz.
+Yaptığı tek ağ bağlantısı güncellemeler içindir: haftada bir GitHub Pages’teki güncelleme listesini okur ve yeni bir sürüm varsa GitHub Releases’ten indirir. Ayarlar’da **Otomatik Güncellemeler** seçeneğini **Kapalı** yaparsanız, **Güncellemeleri Denetle…** düğmesini tıklamadığınız sürece Liftoff internete bağlanmaz.
 
 Sözüme güvenmeyin: her izni kullanan kod açıkta duruyor. [`Liftoff/Preview`](../Liftoff/Preview) içinde (Ekran Kaydı: küçük resimler; Erişilebilirlik: pencereleri listeleme ve değiştirme) ve [`Liftoff/Services`](../Liftoff/Services) içinde (kısayol tuşu, sıcak köşe, izleme dörtgeni hareketi, dört parmakla kaydırma engeli ve `UpdateChecker.swift` içindeki güncelleme denetimi). Little Snitch ya da LuLu da bunu doğrulayacaktır.
 

@@ -84,7 +84,7 @@ Misurate su un Mac reale dall'app stessa (`scripts/selftest.sh` riproduce i nume
 ## Privacy
 
 Liftoff non raccoglie né invia alcun dato su di te. Le miniature delle finestre vengono acquisite e mostrate in locale e non lasciano mai il tuo Mac.
-L’unica connessione di rete serve per gli aggiornamenti: una volta alla settimana legge l’elenco degli aggiornamenti su GitHub Pages e, se c’è una nuova versione, la scarica da GitHub Releases. Disattiva **Verifica aggiornamenti ogni settimana** nelle impostazioni e Liftoff non si connetterà a meno che tu non faccia clic su **Verifica aggiornamenti…**.
+L’unica connessione di rete serve per gli aggiornamenti: una volta alla settimana legge l’elenco degli aggiornamenti su GitHub Pages e, se c’è una nuova versione, la scarica da GitHub Releases. Imposta **Aggiornamenti automatici** su **Disattivato** nelle impostazioni e Liftoff non si connetterà a meno che tu non faccia clic su **Verifica aggiornamenti…**.
 
 Non fidarti sulla parola: il codice che usa ciascun permesso si trova in [`Liftoff/Preview`](../Liftoff/Preview) (Registrazione schermo e audio di sistema: miniature; Accessibilità: elenco e cambio delle finestre) e in [`Liftoff/Services`](../Liftoff/Services) (scorciatoia da tastiera, angolo attivo, gesto sul trackpad, blocco dello scorrimento a quattro dita e la verifica degli aggiornamenti in `UpdateChecker.swift`). Anche Little Snitch o LuLu te lo confermeranno.
 

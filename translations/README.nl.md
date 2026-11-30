@@ -86,7 +86,7 @@ Gemeten op een echte Mac door de app zelf (met `scripts/selftest.sh` reproduceer
 ## Privacy
 
 Liftoff verzamelt of verstuurt geen gegevens over jou. Venstervoorbeelden worden alleen op je Mac gemaakt en getoond en verlaten je Mac nooit.
-De enige netwerkverbinding is voor updates: één keer per week leest Liftoff de updatelijst op GitHub Pages en downloadt een nieuwe versie, als die er is, van GitHub Releases. Zet **Wekelijks op updates controleren** uit in de instellingen en Liftoff gaat alleen online als je op **Zoek naar updates…** klikt.
+De enige netwerkverbinding is voor updates: één keer per week leest Liftoff de updatelijst op GitHub Pages en downloadt een nieuwe versie, als die er is, van GitHub Releases. Zet **Automatische updates** op **Uit** in de instellingen en Liftoff gaat alleen online als je op **Zoek naar updates…** klikt.
 
 Je hoeft me niet op mijn woord te geloven: de code die elke toegang gebruikt staat in [`Liftoff/Preview`](../Liftoff/Preview) (Schermopname: miniaturen; Toegankelijkheid: vensters opvragen en wisselen) en in [`Liftoff/Services`](../Liftoff/Services) (toetscombinatie, interactieve hoek, trackpadgebaar, blokkering van vegen met vier vingers en de updatecontrole in `UpdateChecker.swift`). Ook Little Snitch of LuLu bevestigt het.
 

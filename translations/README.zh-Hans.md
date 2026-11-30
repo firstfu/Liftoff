@@ -84,7 +84,7 @@ macOS 26 用“App”列表取代了经典的启动台网格。如果你喜欢�
 ## 隐私
 
 Liftoff 不会收集或发送任何关于你的数据。窗口缩略图只在你的 Mac 上捕获和显示，不会离开你的电脑。
-它唯一的联网是为了更新：每周读取一次 GitHub Pages 上的更新清单，有新版本时再从 GitHub Releases 下载。在设置中关闭 **每周自动检查更新** 后，除非你点按 **检查更新…**，Liftoff 不会联网。
+它唯一的联网是为了更新：每周读取一次 GitHub Pages 上的更新清单，有新版本时再从 GitHub Releases 下载。在设置中把 **自动更新** 设为 **关闭** 后，除非你点按 **检查更新…**，Liftoff 不会联网。
 
 不必只听我说：每项权限对应的代码都摆在这里，见 [`Liftoff/Preview`](../Liftoff/Preview)（录屏：缩略图；无障碍：列出和切换窗口）与 [`Liftoff/Services`](../Liftoff/Services)（快捷键、触发角、触控板手势、拦截四指轻扫，以及 `UpdateChecker.swift` 中的检查更新）。用 Little Snitch 或 LuLu 也能验证。
 

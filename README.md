@@ -86,7 +86,7 @@ Measured on a real Mac by the app itself (`scripts/selftest.sh` reproduces the n
 ## Privacy
 
 Liftoff doesn't collect or send any data about you. Window thumbnails are captured and shown locally and never leave your Mac.
-The only network connection it makes is for updates: once a week it reads the update feed on GitHub Pages and, if there's a new version, downloads it from GitHub Releases. Turn off **Check for updates weekly** in Settings and Liftoff won't go online unless you click **Check for Updates…**.
+The only network connection it makes is for updates: once a week it reads the update feed on GitHub Pages and, if there's a new version, downloads it from GitHub Releases. Set **Automatic updates** to **Off** in Settings and Liftoff won't go online unless you click **Check for Updates…**.
 
 Don't take my word for it: the code that uses each permission is in [`Liftoff/Preview`](Liftoff/Preview) (Screen Recording: thumbnails; Accessibility: listing and switching windows) and [`Liftoff/Services`](Liftoff/Services) (hotkey, hot corner, trackpad gesture, four-finger swipe blocker, and the update check in `UpdateChecker.swift`). Little Snitch or LuLu will confirm it too.
 

@@ -84,7 +84,7 @@ Von der App selbst auf einem echten Mac gemessen (mit `scripts/selftest.sh` kann
 ## Datenschutz
 
 Liftoff sammelt und sendet keine Daten über dich. Fenstervorschauen werden nur auf deinem Mac erstellt und angezeigt und verlassen ihn nie.
-Die einzige Netzwerkverbindung dient Updates: Einmal pro Woche liest Liftoff die Update-Liste auf GitHub Pages und lädt eine neue Version, falls vorhanden, von GitHub Releases. Schaltest du in den Einstellungen **Wöchentlich nach Updates suchen** aus, geht Liftoff nur online, wenn du auf **Nach Updates suchen…** klickst.
+Die einzige Netzwerkverbindung dient Updates: Einmal pro Woche liest Liftoff die Update-Liste auf GitHub Pages und lädt eine neue Version, falls vorhanden, von GitHub Releases. Stellst du in den Einstellungen **Automatische Updates** auf **Aus**, geht Liftoff nur online, wenn du auf **Nach Updates suchen…** klickst.
 
 Du musst mir das nicht einfach glauben: Der Code, der die jeweilige Berechtigung nutzt, liegt in [`Liftoff/Preview`](../Liftoff/Preview) (Aufnahme von Bildschirm & Systemaudio: Miniaturen; Bedienungshilfen: Fenster auflisten und wechseln) und [`Liftoff/Services`](../Liftoff/Services) (Tastenkurzbefehl, aktive Ecke, Trackpad-Geste, Sperre für das Streichen mit vier Fingern und die Update-Prüfung in `UpdateChecker.swift`). Auch Little Snitch oder LuLu bestätigen es dir.
 
